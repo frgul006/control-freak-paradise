@@ -3695,12 +3695,12 @@ __metadata:
   linkType: hard
 
 "@types/listr@npm:^0.14.4":
-  version: 0.14.4
-  resolution: "@types/listr@npm:0.14.4"
+  version: 0.14.10
+  resolution: "@types/listr@npm:0.14.10"
   dependencies:
     "@types/node": "*"
     rxjs: ^6.5.1
-  checksum: 4adad4be1218aa91554411f725acee5dd4aaeacfaa07041c1ad7f7e9acf7adb59f6a49f2a2694e197c87659411fa2402de2672bd54baed394050a1cca6eed1ff
+  checksum: 42d5313186ec2e95b3e8385accd6bd1a17ea1f21dcb94c45bf626d0acba2a257c50dd3675a8d5161ee1583edbc2db043d545fffead1420c82782359000ef0c64
   languageName: node
   linkType: hard
 
